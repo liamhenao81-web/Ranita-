@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti</title>
+  <!-- Aquí conectamos el diseño (CSS) -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="contenedor-principal">
+    
+    <!-- BARRA LATERAL CON CARITAS -->
+    <aside class="barra-emociones">
+      <h2>¿Cómo te sientes?</h2>
+      <button class="btn-carita" onclick="seleccionarEmocion('feliz')">😄</button>
+      <button class="btn-carita" onclick="seleccionarEmocion('triste')">😢</button>
+      <button class="btn-carita" onclick="seleccionarEmocion('estres')">😰</button>
+      <button class="btn-carita" onclick="seleccionarEmocion('cansancio')">😴</button>
+      <button class="btn-carita" onclick="seleccionarEmocion('enfado')">😡</button>
+    </aside>
+
+    <!-- ZONA PRINCIPAL DERECHA -->
+    <main class="zona-contenido">
+      <h1 id="titulo-bienvenida">Bienvenida, ranita. Elige una carita a la izquierda para empezar</h1>
+
+      <!-- Paso 1: Formas de describir el sentimiento -->
+      <section id="paso-matices" class="caja-paso oculto">
+        <h3>1. ¿Qué palabra describe mejor lo que sientes?</h3>
+        <div id="lista-matices" class="grid-opciones"></div>
+      </section>
+
+      <!-- Paso 2: Qué pasó -->
+      <section id="paso-motivos" class="caja-paso oculto">
+        <h3>2. ¿Por qué sientes esto? ¿Qué pasó?</h3>
+        <div id="lista-motivos" class="grid-opciones"></div>
+      </section>
+
+      <!-- Paso 3: Mensaje final -->
+      <section id="paso-mensaje" class="caja-mensaje oculto">
+        <p id="texto-consejo"></p>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Aquí conectamos la lógica (JavaScript) -->
+  <script src="app.js"></script>
+</body>
+</html>
